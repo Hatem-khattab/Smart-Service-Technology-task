@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - SmartServiceTechnology</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <!-- <link rel="stylesheet" href="~/SmartServiceTechnology.styles.css" asp-append-version="true" />
+    -->
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="brand">
+                <span class="logo-text">Smart Service </span>
+                <span class="tech">Technelogy</span>
+            </div>
+
+            <!-- Desktop & Mobile navigation -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Request a Quote</a></li>
+            </ul>
+
+            <!-- منيو التلفون (visible on mobile) -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="white" class="bi bi-list" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- to close -->
+        <div class="menu-overlay" id="menuOverlay"></div>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="footer-logo">Smart Service Technelogy</div>
+                <div class="footer-tagline">
+                    نبتكر الحلول الذكية لنقودك نحو المستقبل
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-list">
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3 class="footer-title">Contact</h3>
+                <p><span class="contact-icon">👤</span> <strong>HR Dep</strong><br>
+                <p><span class="contact-icon">📞</span> <a href="tel:+07885872103">(962) 788572130</a></p>
+                <p><span class="contact-icon">✉️</span> <a href="mailto:info@aethertech.com">info@SmartService.com</a></p>
+            </div>
+
+            <div class="footer-social">
+                <h3 class="footer-title">Social media</h3>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/company/aether-tech/" class="social-link" target="_blank" rel="noopener noreferrer">🔗 LinkedIn</a>
+                    <a href="https://twitter.com/AetherTech" class="social-link" target="_blank" rel="noopener noreferrer">🐦 Twitter</a>
+                    <a href="https://www.facebook.com/AetherTech" class="social-link" target="_blank" rel="noopener noreferrer">📘 Facebook</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                © 2025 S S Tech. All rights reserved.
+            </div>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Preferences</a>
+            </div>
+        </div>
+    </footer>
+   
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
